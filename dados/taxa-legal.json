@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "07/12/2026",
+ "atualizadoEm": "08/12/2026",
  "fonte": "Banco Central do Brasil (Selic, SGS 1178; taxa legal oficial, SGS 29543), IBGE (IPCA-15, SIDRA 3065) e Resolução CMN 5.171/2024",
  "selicDiaria": {
   "2024-07-01": 10.4,
@@ -614,7 +614,8 @@
   "2026-12-02": 13.65,
   "2026-12-03": 13.65,
   "2026-12-04": 13.65,
-  "2026-12-07": 13.65
+  "2026-12-07": 13.65,
+  "2026-12-08": 13.65
  },
  "ipca15": {
   "2024-07": 0.3,
