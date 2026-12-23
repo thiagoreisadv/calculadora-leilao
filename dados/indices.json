@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "12/12/2026",
+  "atualizadoEm": "23/12/2026",
   "fonte": "Banco Central do Brasil — Sistema Gerenciador de Séries Temporais (SGS)",
   "series": {
     "IPCA": {
@@ -1577,7 +1577,10 @@
         "2026-06": 0.41,
         "2026-07": 0.06,
         "2026-08": -0.4,
-        "2026-09": 0.7
+        "2026-09": 0.7,
+        "2026-10": 0.32,
+        "2026-11": 0.22,
+        "2026-12": 0.67
       }
     },
     "SALARIO_MINIMO": {
